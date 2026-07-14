@@ -30,7 +30,7 @@ Analyses structured data — CSV, JSON, or tabular data — to identify patterns
 
 ## Inputs
 
-The dataset to analyse (CSV, JSON, or tabular text).
+The dataset to analyze (CSV, JSON, or tabular text).
 
 ## Outputs
 

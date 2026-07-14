@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "34dff014-d33b-48ff-9661-393a68d0f37e"
+id: "e9425981-0d59-4fff-9dd2-ffbc05da6153"
 name: "templates-skills"
 display_name: "Skill Templates"
 description: "Skill templates — processing, content creation, code review, research, and analysis"
-version: "1.0.2"
+version: "1.0.3"
 engine: ">=0.1.0"
 
 # --- Attribution ---
@@ -40,3 +40,17 @@ contents:
   documents: 0
   assets: 0
   total: 10
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-14T12:12:23.700Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: []
+    data_handling: []
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/templates-skills/security"

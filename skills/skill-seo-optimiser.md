@@ -2,7 +2,7 @@
 type: skill
 id: skill-seo-optimiser
 title: "SEO Optimiser"
-description: "Analyses and optimises content for target keywords, meta tags, and search performance"
+description: "Analyses and optimizes content for target keywords, meta tags, and search performance"
 tags: [Production, Template]
 connections: []
 metadata:
@@ -30,8 +30,8 @@ Reviews content for SEO performance and suggests optimisations: keyword placemen
 
 ## Inputs
 
-Content to optimise and target keywords.
+Content to optimize and target keywords.
 
 ## Outputs
 
-Optimised content with SEO recommendations report.
+Optimized content with SEO recommendations report.

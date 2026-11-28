@@ -3,7 +3,7 @@ id: "e9425981-0d59-4fff-9dd2-ffbc05da6153"
 name: "templates-skills"
 display_name: "Skill Templates"
 description: "Skill templates — processing, content creation, code review, research, and analysis"
-version: "1.0.5"
+version: "1.0.6"
 engine: ">=0.1.0"
 
 # --- Attribution ---
@@ -28,7 +28,11 @@ requires:
   data_handling: []
 
 # --- Manifest flags ---
-template: true
+# GH#1388 — a LIBRARY, not a template. The five skills this package ships are finished and
+# executable rather than fill-in-the-blank material, and no workflow here invokes them.
+# Unlike the flag it replaces, this declaration is GRADED: the scan refuses it if the package
+# runs its own nodes or ships none for anyone else to run.
+library: true
 
 # --- Contents ---
 contents:
@@ -43,7 +47,7 @@ contents:
 
 security:
   status: "pass"
-  scanned_at: "2026-11-28T16:17:18.807Z"
+  scanned_at: "2026-11-28T16:28:40.997Z"
   scanner_version: "3.3.0"
   syntactic: "pass"
   structural: "pass"

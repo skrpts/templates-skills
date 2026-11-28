@@ -1,5 +1,5 @@
 ---
-type: skill
+type: document
 id: skill-meeting-summariser
 title: "Meeting Summariser"
 description: "Extracts key decisions, action items, and discussion points from meeting transcripts"

@@ -1,5 +1,5 @@
 ---
-type: skill
+type: document
 id: skill-seo-optimiser
 title: "SEO Optimiser"
 description: "Analyses and optimizes content for target keywords, meta tags, and search performance"

@@ -1,5 +1,5 @@
 ---
-type: skill
+type: document
 id: skill-email-drafter
 title: "Email Drafter"
 description: "Generates professional email drafts from topic, recipient context, and desired tone"

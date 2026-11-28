@@ -3,7 +3,7 @@ id: "e9425981-0d59-4fff-9dd2-ffbc05da6153"
 name: "templates-skills"
 display_name: "Skill Templates"
 description: "Skill templates — processing, content creation, code review, research, and analysis"
-version: "1.0.3"
+version: "1.0.5"
 engine: ">=0.1.0"
 
 # --- Attribution ---
@@ -32,18 +32,18 @@ template: true
 
 # --- Contents ---
 contents:
-  skills: 10
+  skills: 5
   prompts: 0
   workflows: 0
   services: 0
   sources: 0
-  documents: 0
+  documents: 5
   assets: 0
   total: 10
 
 security:
   status: "pass"
-  scanned_at: "2026-07-14T12:12:23.700Z"
+  scanned_at: "2026-11-28T16:17:18.807Z"
   scanner_version: "3.3.0"
   syntactic: "pass"
   structural: "pass"

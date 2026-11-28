@@ -1,5 +1,5 @@
 ---
-type: skill
+type: document
 id: skill-data-analyser
 title: "Data Analyser"
 description: "Analyses structured data and produces statistical summaries, trends, and insights"

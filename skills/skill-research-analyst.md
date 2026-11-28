@@ -4,6 +4,13 @@ id: skill-research-analyst
 title: "Research Analyst"
 description: "Analyses a topic and produces structured research findings"
 tags: [Production, Template]
+inputs:
+  topic:
+    label: "Topic"
+    description: "The subject to analyse into findings, trends, risks and recommendations"
+    example: "Adoption of on-device inference in consumer applications"
+    required: true
+    type: text
 connections: []
 metadata:
   template_category: "Research"

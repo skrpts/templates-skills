@@ -1,5 +1,5 @@
 ---
-type: skill
+type: document
 id: skill-quality-reviewer
 title: "Quality Reviewer"
 description: "Evaluates content or deliverables against a rubric or quality checklist"
